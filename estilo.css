@@ -1,0 +1,22 @@
+header{width: 100%;height: 200px;background-color: #b0c4de;
+    background: url('logo.jpg')center;
+    background-repeat: repeat;}
+#principal{width: 100%;height: 500px;background-color: #ffa07a;
+    background: url('banner.jpg')center;
+    background-repeat: no-repeat;}
+#topCategorias{width: 100%;height: 100px;background-color: #ffa10ad6;
+    font-weight: bold;
+    font-size: 2em;
+    text-align: center;
+    line-height: 5px;}
+#categoria1{width: 50%;height: 100px; font-weight: 500;background-color: #b0c4de;}
+#categoria2{width: 25%;height: 100px; font-weight: 500; background-color: #b0c4de;
+    margin-left: 50%;margin-top: -100px;}
+#categoria3{width: 25%;height: 100px; font-weight: 500; background-color: #b0c4de;
+    margin-left: 75%;margin-top: -100px;}
+#footer{width: 100%;height: 150px;background-color: #d21613; text-align: center;
+    margin-top: 30px;
+    line-height: 30px;}
+
+
+
